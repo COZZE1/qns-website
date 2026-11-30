@@ -710,6 +710,10 @@ a {
   max-width: 16ch;
 }
 
+.theory h2 {
+  max-width: 22ch;
+}
+
 .section-intro {
   margin: 0 0 36px;
   max-width: 56ch;
