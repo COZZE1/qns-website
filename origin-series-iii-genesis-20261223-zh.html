@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Origin 系列 III &amp; Project Genesis 年末里程碑 · 量子叙事学派</title>
+<meta name="description" content="QNS Origin 系列 III 与 Project Genesis 年末里程碑，2026-12-23：9 份封箱成果，G-8 DOI 10.5281/zenodo.25564654。预印本，未经同行评审，外部定理未审计。">
+<style>*{box-sizing:border-box}
+body{font-family:Georgia,"Songti SC","Noto Serif SC","Times New Roman",serif;max-width:820px;margin:0 auto;padding:36px 20px 56px;line-height:1.8;color:#111;background:#fff}
+h1{font-size:1.42rem;line-height:1.35;margin:0 0 8px}h2{font-size:1.12rem;margin:28px 0 6px}.lead{color:#444;font-size:.95rem;margin:0 0 18px}p{margin:.65em 0}a{color:#0055aa}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid #ccc;font-size:.82rem;color:#555}
+.nav{font-size:.88rem;margin:12px 0 16px}.nav a{margin-right:12px}.small{font-size:.88rem;color:#555}
+ul{padding-left:1.4em}li{margin:0 0 12px}</style>
+</head>
+<body>
+<h1>QNS Origin 系列 III &amp; Project Genesis 年末里程碑</h1>
+<p class="lead">宣传稿 · 2026-12-23 · 马楠杰（Nanjie Ma）· <a href="https://orcid.org/0009-0002-4415-1209">ORCID 0009-0002-4415-1209</a><br>
+<span class="small">本稿计数口径累计 31 篇独立预印本（<a href="mb-mathematics-zh.html">官网 MB 页</a>现列 33 条，为其列示口径，两者不混算）· 34 个零导入纯 Init Lean 4.37.1 内核（255 条公开定理）· 35 个零浮点 Python 3 验证器。</span></p>
+<div class="nav"><a href="index.html">首页</a><a href="news-zh.html">新闻</a><a href="mb-mathematics-zh.html">MB 数学线</a><a href="origin-series-iii-genesis-20261223-en.html">English</a></div>
+
+<p>截至 2026 年 12 月 23 日，QNS Origin 系列 III（M-D1 v3.0、M-D2 v4.0、M-D3 v3.0）与 Project Genesis（G-1 V1、G-3 V1、G-4 V1.1、G-6 V1、G-7 V1、G-8 V1）共 9 份零重叠封箱成果已全部通过独立双机零浮点 Python 3（0-Diff）与零导入纯 Init Lean 4.37.1（累计 34 个内核、255 条公开定理、0 Mathlib、0 sorryAx、0 Lean.ofReduceBool、0 警告）双引擎审计，并配套 7 合 1 实数域 ℝ Mathlib4 工程总包（QNS_Mathlib_Real_Suite_v3_20261223.zip，22 条定理/引理，0 sorry）。</p>
+
+<h2>有限自由概率（M-D1 v3.0、G-4 v1.1、G-6 V1、G-7 V1、G-8 V1）</h2>
+<ul>
+<li><strong>全次数 Gram–Woodbury Schur 矩阵生成算子与一般非对称 5 次 Stam/EPI 无条件证明（G-8 V1，首编 8/8 零补丁双绿）：</strong>对一切实根多项式（d ≥ 3，对称与一般非对称）建立精确多项式、自动严格正定的 Gram–Woodbury Schur 矩阵算子，完整复现此前所有低次与对称矩阵，并借 4 变量合同剪切全分离（单多项式 4 根间距因子 76/76、503/503、75/75、76/76 全正、0 负项）无条件证出一般非对称 5 次有限自由 Stam 不等式、仿射 He<sub>5</sub> 刚性与一般 5 次有限自由熵幂不等式（EPI）；同时精确定位固定规范超加性在一般 d = 6 与对称 d = 10 的相变前沿。Zenodo DOI：<a href="https://doi.org/10.5281/zenodo.25564654" target="_blank" rel="noopener">10.5281/zenodo.25564654</a>（Continues G-7，<a href="https://doi.org/10.5281/zenodo.25563077" target="_blank" rel="noopener">10.5281/zenodo.25563077</a>）；Python + Lean 8/8。</li>
+<li><strong>对称 d = 1…9 完整无条件阶梯与一般非对称 d = 4（M-D1 v3.0、G-4 v1.1、G-6 V1、G-7 V1）：</strong>对称 6/7 次以 2×2 Schur 矩阵实现 888/888 单纯形全正，对称 8/9 次以 3×3 Schur 矩阵实现 8 变量位压缩 135,832/135,832 项全正，并给出贯通一切对称次数 d ≥ 6 的 (1,1) Schur 主元闭式通项律与全次数 1/d 连续统涌现放大律。</li>
+</ul>
+
+<h2>双曲多项式与正几何信息几何（M-D2 v4.0、G-3 V1）</h2>
+<p>在任意次数 d ≥ 1、任意维数 N ≥ 1 上，通过对称 2-平面 Jordan–Bessel 分解与行列式 Gauss–Codazzi 主方程，无条件证明双曲 Monge–Ampère 严格凸性普适谱下界 β<sub>coord</sub>(x) ≥ (1/d) g<sub>x</sub>（越过非行列式、非 SOS 广义 Lax 壁垒）；在正几何规范形式曲率上发现 N = 4 维 CAT(0) 相变定律 K<sub>g</sub> = +1/(N(N−1)) 与精确前向 EFT-hedron 交叉界。</p>
+
+<h2>量子多体信息几何与 KMB 度规（M-D3 v3.0、G-1 V1）</h2>
+<p>经由量子数据处理不等式与 Legendre 对偶，给出全维自由费米子 KMB 矩阵控制、非线性二元 KL 输运熵及 N = 2 vs N ≥ 3 退相干 MLSI 维数相变；推进至强相互作用全连接排斥量子费米子普适 2 D<sub>prod</sub> ≤ (1/2) I<sub>N</sub> 控制、三态相互作用三分法与量子部分迹 RG Fisher 收缩。</p>
+
+<footer>范围声明：以上均为 Standard B 纯数学 / 数学物理预印本，未经同行评审、不是期刊录用，外部定理未审计。一般任意次数非对称有限自由 Stam 猜想（d ≥ 6）仍未解决，不作 Standard A 无背景发生学兑付主张；Mathlib4 实数域总包标记为 PENDING_MATHLIB_BUILD。完整存录见 <a href="mb-mathematics-zh.html">MB 数学线页（33 条）</a>。</footer>
+</body>
+</html>
