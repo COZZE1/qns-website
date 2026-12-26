@@ -316,7 +316,7 @@ a {
 
 .record-photo-row {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 10px;
 }
 
@@ -332,8 +332,9 @@ a {
 .record-photo-row img {
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: top center;
   background: #0e1218;
 }
 
