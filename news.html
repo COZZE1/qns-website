@@ -13,15 +13,51 @@
     <a class="nav-brand" href="index.html" aria-label="Quantum Narrative School">
       <span>Quantum Narrative School</span>
     </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
     <ul class="nav-links">
       <li><a href="correction-erratum-20261030-en.html"><strong>Correction</strong></a></li>
-      <li><a href="covering-kernel-on-record-en.html"><strong>Covering kernel</strong></a></li>
+      <li class="has-drop">
+        <div class="nav-parent-row">
+          <a href="covering-kernel-on-record-en.html"><strong>Covering kernel</strong></a>
+          <button type="button" class="nav-caret" aria-label="Covering kernel pages" aria-expanded="false"></button>
+        </div>
+        <ul class="nav-drop">
+          <li><a href="covering-kernel-on-record-en.html">Covering kernel</a></li>
+          <li><a href="step-0-origin-en.html">STEP-0 ORIGIN</a></li>
+          <li><a href="covering-kernel-seed-assessment-en.html">Seed assessment</a></li>
+        </ul>
+      </li>
+      <li><a href="mb-mathematics-en.html"><strong>MB mathematics</strong></a></li>
       <li><a href="news.html"><strong>News</strong></a></li>
       <li><a href="stipulated-hosts-on-record-en.html"><strong>Gravity / QFT / graphs</strong></a></li>
+      <li class="has-drop">
+        <div class="nav-parent-row">
+          <a href="published-companions-en.html"><strong>Record</strong></a>
+          <button type="button" class="nav-caret" aria-label="On-record class pages" aria-expanded="false"></button>
+        </div>
+        <ul class="nav-drop">
+          <li><a href="spectral-algebra-on-record-en.html">Spectral algebra</a></li>
+          <li><a href="scoped-negatives-on-record-en.html">Negatives</a></li>
+          <li><a href="form-note-on-record-en.html">Form note</a></li>
+          <li><a href="independent-manuscript-on-record-en.html">Independent</a></li>
+          <li><a href="published-companions-en.html">Class board</a></li>
+          <li><a href="objective-assessment-en.html">Objective reassessment</a></li>
+        </ul>
+      </li>
       <li><a href="evolution-pi-to-18-en.html"><strong>πei dictionary</strong></a></li>
-      <li><a href="index.html#about">About</a></li>
-      <li><a href="index.html#visuals">Visuals</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
+      <li class="has-drop">
+        <div class="nav-parent-row">
+          <a href="index.html#about">About</a>
+          <button type="button" class="nav-caret" aria-label="About, visuals, contact" aria-expanded="false"></button>
+        </div>
+        <ul class="nav-drop">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#visuals">Visuals</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </li>
     </ul>
   </header>
   <main id="main">
@@ -804,5 +840,6 @@
       </p>
     </div>
   </footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
