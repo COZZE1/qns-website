@@ -217,7 +217,8 @@ a {
 
 .nav-links {
   display: flex;
-  gap: clamp(14px, 2vw, 26px);
+  align-items: center;
+  gap: clamp(10px, 1.5vw, 20px);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -226,13 +227,121 @@ a {
 .nav-links a {
   color: rgba(245, 244, 241, 0.78);
   text-decoration: none;
-  font-size: 0.78rem;
-  letter-spacing: 0.12em;
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
 .nav-links a:hover {
   color: var(--accent);
+}
+
+.has-drop {
+  position: relative;
+}
+
+.nav-parent-row {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.nav-caret {
+  display: none;
+  width: 22px;
+  height: 22px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: rgba(245, 244, 241, 0.7);
+  cursor: pointer;
+}
+
+.nav-caret::before {
+  content: "";
+  display: block;
+  margin: 8px auto 0;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid currentColor;
+}
+
+.has-drop .nav-drop {
+  display: none;
+  position: absolute;
+  top: calc(100% - 2px);
+  left: 0;
+  min-width: 232px;
+  margin: 0;
+  padding: 10px 0;
+  list-style: none;
+  background: rgba(5, 6, 8, 0.96);
+  border: 1px solid var(--line-light);
+  z-index: 60;
+}
+
+.has-drop:last-child .nav-drop {
+  left: auto;
+  right: 0;
+}
+
+.has-drop:hover > .nav-drop,
+.has-drop:focus-within > .nav-drop {
+  display: block;
+}
+
+.has-drop .nav-drop a {
+  display: block;
+  padding: 9px 16px;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-size: 0.78rem;
+}
+
+.has-drop .nav-drop a:hover {
+  background: rgba(245, 244, 241, 0.06);
+}
+
+.record-photos {
+  padding-top: 2.2rem;
+  padding-bottom: 2.4rem;
+}
+
+.record-photos-intro {
+  margin: 0.45rem 0 1.1rem;
+  max-width: 46rem;
+}
+
+.record-photo-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.record-photo-row a {
+  display: block;
+  background: #fff;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+}
+
+.record-photo-row img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: #0e1218;
+}
+
+.record-photo-row span {
+  display: block;
+  padding: 8px 10px 10px;
+  font-size: 0.78rem;
+  color: var(--muted);
 }
 
 .nav-toggle {
@@ -1107,9 +1216,12 @@ a {
     inset: var(--nav-h) 0 auto;
     display: none;
     flex-direction: column;
+    align-items: stretch;
     gap: 0;
     padding: 8px 18px 18px;
     background: rgba(5, 6, 8, 0.97);
+    max-height: calc(100vh - var(--nav-h));
+    overflow-y: auto;
   }
 
   .nav-links.is-open {
@@ -1120,6 +1232,42 @@ a {
     display: block;
     padding: 14px 0;
     border-top: 1px solid var(--line-light);
+  }
+
+  .nav-caret {
+    display: inline-block;
+  }
+
+  .nav-parent-row {
+    justify-content: space-between;
+    border-top: 1px solid var(--line-light);
+  }
+
+  .nav-parent-row a {
+    border-top: 0;
+    flex: 1;
+  }
+
+  .has-drop .nav-drop {
+    display: none;
+    position: static;
+    min-width: 0;
+    border: 0;
+    background: transparent;
+    padding: 0 0 8px 14px;
+  }
+
+  .has-drop:hover > .nav-drop,
+  .has-drop:focus-within > .nav-drop {
+    display: none;
+  }
+
+  .has-drop.is-open .nav-drop {
+    display: block;
+  }
+
+  .has-drop .nav-drop a {
+    padding: 10px 0;
   }
 }
 
