@@ -25,9 +25,25 @@
       a.addEventListener("click", () => {
         links.classList.remove("is-open");
         toggle.setAttribute("aria-expanded", "false");
+        links.querySelectorAll(".has-drop.is-open").forEach((item) => {
+          item.classList.remove("is-open");
+          const caret = item.querySelector(".nav-caret");
+          if (caret) caret.setAttribute("aria-expanded", "false");
+        });
       });
     });
   }
+
+  document.querySelectorAll(".has-drop").forEach((item) => {
+    const caret = item.querySelector(".nav-caret");
+    if (!caret) return;
+    caret.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const open = item.classList.toggle("is-open");
+      caret.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
 
   const reveals = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
