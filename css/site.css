@@ -1318,3 +1318,67 @@ a {
   .logo-mark-svg .tri-b { transform: rotate(40deg); }
   .logo-mark-svg .tri-c { transform: rotate(80deg); }
 }
+
+/* Poster lightbox: click a poster to view it large, button below goes to the paper */
+.poster-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(8, 10, 14, 0.92);
+  padding: 18px;
+}
+.poster-lightbox[hidden] { display: none; }
+.poster-lightbox-figure {
+  margin: 0;
+  max-width: min(92vw, 620px);
+  max-height: 94vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.poster-lightbox-img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(94vh - 118px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background: #0e1218;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+.poster-lightbox-caption {
+  color: #f5f4f1;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.poster-lightbox-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.poster-lightbox-paper,
+.poster-lightbox-close {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.poster-lightbox-paper {
+  background: #f5f4f1;
+  color: #10141b;
+  border: 1px solid #f5f4f1;
+  font-weight: 600;
+}
+.poster-lightbox-close {
+  background: transparent;
+  color: #f5f4f1;
+  border: 1px solid rgba(245, 244, 241, 0.45);
+}
+.record-photo-row a { cursor: zoom-in; }
